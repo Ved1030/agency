@@ -7,7 +7,7 @@ import FloatingGradient from '@/components/ui/FloatingGradient';
 
 export default function CTASection() {
   return (
-    <section className="relative py-24 sm:py-32 overflow-hidden bg-[var(--foreground)]">
+    <section className="relative py-24 sm:py-32 overflow-hidden bg-[#09090b]">
       <FloatingGradient className="top-1/2 left-1/4 -translate-y-1/2 w-96 h-96" color="var(--primary)" />
       <FloatingGradient className="bottom-0 right-1/4 w-80 h-80" color="var(--secondary)" />
 

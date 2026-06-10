@@ -14,6 +14,9 @@ export const SITE = {
   },
 } as const;
 
+export const WHATSAPP_NUMBER = '15551234567';
+export const WHATSAPP_MESSAGE = 'Hello VPVM, I would like to discuss a project.';
+
 export const NAV_LINKS = [
   { label: 'Home', href: '/' },
   { label: 'Services', href: '/services' },

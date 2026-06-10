@@ -4,8 +4,9 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu } from 'lucide-react';
+import { Menu, Sun, Moon } from 'lucide-react';
 import { NAV_LINKS, SITE } from '@/constants/site';
+import { useTheme } from '@/hooks/useTheme';
 import MobileNav from '@/components/ui/MobileNav';
 import { cn } from '@/lib/helpers';
 
@@ -14,6 +15,7 @@ export default function Navbar() {
   const [isMobileOpen, setIsMobileOpen] = useState(false);
   const pathname = usePathname();
   const isHome = pathname === '/';
+  const { theme, toggleTheme, mounted } = useTheme();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -74,6 +76,25 @@ export default function Navbar() {
             </nav>
 
             <div className="flex items-center gap-3">
+              {mounted && (
+                <button
+                  onClick={toggleTheme}
+                  className={cn(
+                    'p-2 rounded-lg transition-all duration-200',
+                    !isScrolled && isHome
+                      ? 'text-zinc-300 hover:text-white hover:bg-white/10'
+                      : 'text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:bg-[var(--muted)]'
+                  )}
+                  aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
+                >
+                  {theme === 'dark' ? (
+                    <Sun className="w-5 h-5" />
+                  ) : (
+                    <Moon className="w-5 h-5" />
+                  )}
+                </button>
+              )}
+
               <Link
                 href="/contact"
                 className={cn(

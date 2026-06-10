@@ -6,6 +6,7 @@ import ProcessSection from '@/sections/Process';
 import TechStackSection from '@/sections/TechStack';
 import PricingSection from '@/sections/Pricing';
 import TestimonialsSection from '@/sections/Testimonials';
+import FAQSection from '@/sections/FAQ';
 import CTASection from '@/sections/CTA';
 import ContactSection from '@/sections/Contact';
 
@@ -20,6 +21,7 @@ export default function HomePage() {
       <TechStackSection />
       <PricingSection />
       <TestimonialsSection />
+      <FAQSection />
       <CTASection />
       <ContactSection />
     </>
