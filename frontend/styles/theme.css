@@ -1,0 +1,113 @@
+:root {
+  --background: #ffffff;
+  --foreground: #0a0a0b;
+  --muted: #f4f4f5;
+  --muted-foreground: #71717a;
+  --card: #ffffff;
+  --card-foreground: #0a0a0b;
+  --card-border: #e4e4e7;
+  --popover: #ffffff;
+  --popover-foreground: #0a0a0b;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --primary-muted: #dbeafe;
+  --secondary: #6366f1;
+  --secondary-foreground: #ffffff;
+  --secondary-muted: #e0e7ff;
+  --accent: #06b6d4;
+  --accent-foreground: #ffffff;
+  --accent-muted: #cffafe;
+  --border: #e4e4e7;
+  --border-light: #f0f0f3;
+  --input: #e4e4e7;
+  --ring: #2563eb;
+  --radius: 8px;
+  --radius-sm: 4px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.04);
+  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.08), 0 1px 2px -1px rgb(0 0 0 / 0.04);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.06), 0 2px 4px -2px rgb(0 0 0 / 0.04);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.04);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.08), 0 8px 10px -6px rgb(0 0 0 / 0.04);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.15);
+  --shadow-glow: 0 0 20px rgba(37, 99, 235, 0.15);
+  --gradient-primary: linear-gradient(135deg, #2563eb, #6366f1);
+  --gradient-secondary: linear-gradient(135deg, #6366f1, #06b6d4);
+  --gradient-accent: linear-gradient(135deg, #06b6d4, #2563eb);
+  --gradient-hero: linear-gradient(135deg, #0a0a0b 0%, #1a1a2e 50%, #16213e 100%);
+  --gradient-card: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(37,99,235,0.02) 100%);
+  --container-sm: 640px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-xl: 1280px;
+  --container-2xl: 1400px;
+  --font-sans: 'Geist Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Geist Mono Variable', 'JetBrains Mono', monospace;
+  --spacing-0: 0px;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-20: 80px;
+  --spacing-24: 96px;
+  --transition: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+  --z-navbar: 100;
+  --z-mobile-nav: 200;
+  --z-modal: 300;
+}
+
+.dark {
+  --background: #09090b;
+  --foreground: #fafafa;
+  --muted: #1a1a2e;
+  --muted-foreground: #a1a1aa;
+  --card: #111118;
+  --card-foreground: #fafafa;
+  --card-border: #27272a;
+  --popover: #111118;
+  --popover-foreground: #fafafa;
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+  --primary-muted: #1e3a5f;
+  --secondary: #818cf8;
+  --secondary-foreground: #ffffff;
+  --secondary-muted: #312e81;
+  --accent: #22d3ee;
+  --accent-foreground: #ffffff;
+  --accent-muted: #164e63;
+  --border: #27272a;
+  --border-light: #1f1f23;
+  --input: #27272a;
+  --ring: #3b82f6;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.3), 0 1px 2px -1px rgb(0 0 0 / 0.2);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.2);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.2);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.3), 0 8px 10px -6px rgb(0 0 0 / 0.2);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.4);
+  --shadow-glow: 0 0 20px rgba(59, 130, 246, 0.2);
+  --gradient-card: linear-gradient(180deg, rgba(17,17,24,0) 0%, rgba(37,99,235,0.05) 100%);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
